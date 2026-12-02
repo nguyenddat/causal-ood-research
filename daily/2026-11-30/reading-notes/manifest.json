@@ -1,0 +1,59 @@
+{
+  "import_date": "2026-12-02",
+  "files": [
+    {
+      "source_vault": "ALL",
+      "source_path": "Notes bout Rs Topics/Causal Learning/Papers/Causal vs Anticausal - Causal.md",
+      "copy": "Causal vs Anticausal - Causal.md",
+      "sha256": "aad6091a7763df82cb850e81437a6f65eb0224ad878034e364e55f3ef1b5d42c"
+    },
+    {
+      "source_vault": "ALL",
+      "source_path": "Notes bout Rs Topics/Causal Learning/Additive Noise Model.md",
+      "copy": "Additive Noise Model.md",
+      "sha256": "80df9a900ab4bdf514e302cf401759a96e10c023e542861773139396ff4f5a72"
+    },
+    {
+      "source_vault": "ALL",
+      "source_path": "Notes bout Rs Topics/Causal Learning/Causal Graphical Model.md",
+      "copy": "Causal Graphical Model.md",
+      "sha256": "4e271993a68979d6762f5dcd120ad9a62df6d9e0803b572eefe0cac8305875f9"
+    },
+    {
+      "source_vault": "ALL",
+      "source_path": "Notes bout Rs Topics/Causal Learning/Structural Causal Model.md",
+      "copy": "Structural Causal Model.md",
+      "sha256": "d78639bd82013ba7778344ba7af2cbb435f05f2c5be5765612b86600ba5fa475"
+    },
+    {
+      "source_vault": "ALL",
+      "source_path": "Notes bout Rs Topics/Distribution Shift/IID.md",
+      "copy": "IID.md",
+      "sha256": "9ac202d8e977e7eaa891500ad157da0a1efb03ab91304d3d078a0e21e7c4e4a0"
+    },
+    {
+      "source_vault": "ALL",
+      "source_path": "Notes bout Rs Topics/Distribution Shift/Concept Drift.md",
+      "copy": "Concept Drift.md",
+      "sha256": "e12656fc2535cd0571cdcfbbffde066def8852b2e870a3a53bd8373243069076"
+    },
+    {
+      "source_vault": "ALL",
+      "source_path": "Notes bout Rs Topics/Distribution Shift/Covariate Shift.md",
+      "copy": "Covariate Shift.md",
+      "sha256": "f16959c22b14cecd7d6f7c686ad725608fd93f56e30073128014e68c05043fb8"
+    },
+    {
+      "source_vault": "ALL",
+      "source_path": "Papers/Library/On Causal and Anticausal Learning.md",
+      "copy": "On Causal and Anticausal Learning.md",
+      "sha256": "8287072ca105634ea101d32b253f4cf85f0026d18306f7088b2ed250de825f2f"
+    },
+    {
+      "source_vault": "ALL",
+      "source_path": "Papers/Topics/Causal Learning.md",
+      "copy": "Causal Learning.md",
+      "sha256": "8da7b5d9115314931bb62af11042db671861a5416fc8b4c682f08049e8aed6b5"
+    }
+  ]
+}

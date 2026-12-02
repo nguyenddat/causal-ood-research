@@ -1,0 +1,2 @@
+# Preserve imported Markdown bytes for source hashes and provenance.
+*.md -text

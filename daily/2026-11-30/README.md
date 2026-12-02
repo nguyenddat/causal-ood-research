@@ -20,3 +20,8 @@ Diagnostic assessment of causal thinking, anticausal NILM prediction and distrib
 
 ## Acceptance Criteria
 Correctly distinguish generative and predictive direction, derive both posteriors, identify at least two possible shifts and distinguish intervention from conditioning. Mark uncertainties honestly, label AI support, commit/push. Do not assume mastery from AI-generated material.
+
+
+## Reading evidence — imported 2026-12-02 (AI-recorded)
+
+The learner reports completing analysis of the Abstract and Introduction in Obsidian ALL. See the [imported reading notes](reading-notes/README.md) and [Day 00 journal](../../journal/2026-11-30.md). Nine selected notes are copied verbatim with a source manifest; the original vault is unchanged. Prior AI assistance within those notes has not been fully attributed. Independent diagnostic answers remain pending; this import does not establish mastery or complete Day 00.
