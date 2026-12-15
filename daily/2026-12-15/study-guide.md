@@ -1,0 +1,10 @@
+# Checkpoint: causal versus anticausal risk (AI-authored)
+Source: Schölkopf et al., On Causal and Anticausal Learning (ICML 2012), https://icml.cc/2012/papers/625.pdf — Sections 2 (Predicting Effect from Cause) and 3 (Predicting Cause from Effect), introductory paragraphs only; skip detailed algorithms and Section 4.
+## Theory
+A stable forward conditional P(S|Y) need not imply a stable inverse P(Y|S). For NILM, Y is appliance state and S is aggregate observation. Even a stable physical device signature does not guarantee a stable forward conditional when background loads vary. Under pure prior shift, the inverse posterior changes by Bayes' rule. Risk also depends on the environment's marginal distribution; stable conditional alone does not guarantee equal average risk. Conditioning on a common effect is not intervention.
+## Independent exercise
+Let Y be binary, S binary, P(S=1|Y=1)=0.8 and P(S=1|Y=0)=0.3. Source P(Y=1)=0.25; target=0.75. (1) Derive both posteriors and Bayes decisions under 0–1 loss; compute expected source and target error of the fixed source classifier. (2) Draw Y→S←B, with background B independent of Y before observing S; explain conditioning vs do(S) and how a change in B can break the likelihood assumption. (3) State what additional assumptions would allow estimating target prior from unlabeled S; distinguish adaptation from domain generalization.
+## Optional CPU check
+NumPy seed 42, 10000 independent samples per environment. Draw Y then S using the specified Bernoulli probabilities. Freeze source classifier before target evaluation. Compare empirical errors with analytical values; report sampling variability and limitation of iid data for time series. No target labels for tuning.
+## Completion
+Save independent derivation in journal/2026-12-15.md (label AI help separately), optional code experiments/risk_checkpoint_20261215.py. Record assumptions, unresolved questions and reproducibility. This guide is original explanatory material, not a reproduction of the paper.
