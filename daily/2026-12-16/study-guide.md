@@ -1,0 +1,12 @@
+# Integrated causal foundations checkpoint (AI-authored)
+Source verified 2026-12-16: Schölkopf et al. (2012), [On Causal and Anticausal Learning](https://icml.cc/2012/papers/625.pdf), Sections 2 Predicting Effect from Cause and 3 Predicting Cause from Effect, opening paragraphs. Skip SSL and Section 4.
+## Theory
+SCM specifies structural assignments, not merely regression. Conditioning selects observations; intervention replaces an assignment. A collider can induce dependence when conditioned on. For NILM, appliance state causes aggregate observations, while prediction reverses this direction. A stable device signature does not ensure stable aggregate likelihood when background changes. Bayes combines likelihood and prior; neither equal risk nor stable posterior follows automatically from a stable physical mechanism.
+## Independent assessment
+1. Let H,U,V be independent standard Gaussian variables, Y=H+U, B=H+V, S=Y+B. Draw DAG, derive E[S|Y=y] and E[S|do(Y=y)], explain adjustment and collider conditioning.
+2. Binary appliance Y and background Z independently switch with probabilities p,q; S=100(Y+Z). Compare environments (p,q)=(0.2,0.8) and (0.8,0.2). Derive P(S), P(Y=1|S=100), and explain why unlabeled target observations alone cannot distinguish the two. State a sufficient additional assumption and distinguish adaptation from generalization.
+3. Extend Y to a two-state Markov chain with transition probabilities a=P(ON|OFF), b=P(OFF|ON). Derive stationary ON probability and give two transition matrices with equal stationary prior but different persistence. Explain why iid marginal matching is insufficient for temporal OOD.
+## CPU exercise
+NumPy seed 42, 10000 samples per environment. Simulate questions 1 and 2, compare analytical and empirical conditional means/posteriors; for Q1 estimate regression slope and simulate intervention by replacing Y with fixed values. For Q3 simulate two stationary chains, compare occupancy and mean ON run length. Report sampling uncertainty, assumptions and limitations. Freeze any source predictor before target evaluation; target labels only for evaluation. No GPU.
+## Completion
+Save independent derivations and DAG in journal/2026-12-16.md, code in experiments/foundations_checkpoint_20261216.py and results in experiments/results/foundations_checkpoint_20261216.md. Record seed, commands, predictions before execution, discrepancies, and AI assistance separately. This guide is original explanatory material, not a reproduction of the paper.
