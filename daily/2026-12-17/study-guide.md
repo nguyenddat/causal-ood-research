@@ -1,0 +1,10 @@
+# Backdoor adjustment checkpoint — AI-authored
+Source verified 2026-12-17: Hernán & Robins, Causal Inference: What If, https://miguelhernan.org/whatifbook, Chapter 7 Confounding, sections 7.1 The structure of confounding and 7.3 Confounding and the backdoor criterion. Skip remaining sections and estimation chapters.
+## Theory
+Identification asks whether an intervention quantity is determined by observed distribution plus assumptions; estimation asks how to approximate it from finite samples. For a pre-treatment adjustment set H satisfying backdoor, consistency and positivity, E[S|do(A=a)] = integral E[S|A=a,H=h] dP(h). Conditioning on A alone changes the mix of H. Conditioning on a collider can instead introduce bias. DML cannot rescue an unidentified estimand.
+## Independent exercises
+Let H,U,V independent standard normals, A=H+U, S=2A+3H+V. 1. Draw DAG and derive naive regression slope and adjusted causal slope. 2. Explain why adjustment fails if H is hidden and why adding a descendant of A is not automatically valid. 3. For target H with mean 2 and variance 4, unchanged structural equations, derive naive slope and intervention mean; distinguish transport of causal slope from transport of outcome mean.
+## CPU
+NumPy seed 42, n=10000 per environment. Generate source and target with H distributions above; fit OLS with intercept on A alone and A,H; compare slopes with derivations. Simulate do(A=1) by replacing A assignment; compare mean to standardization using fitted source conditional model and target H (explicitly adaptation, not pure DG). Report assumptions, finite-sample error, commands and no target-label tuning. Synthetic example, not real NILM. In NILM aggregate is an effect of device activity; causal effect estimation is distinct from disaggregation.
+## Completion
+Write independent derivations in journal/2026-12-17.md, code experiments/backdoor_checkpoint_20261217.py and results experiments/results/backdoor_checkpoint_20261217.md; label AI assistance separately. Do not overwrite existing work.
