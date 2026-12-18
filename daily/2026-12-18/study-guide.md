@@ -1,0 +1,11 @@
+# Consolidation checkpoint — 2026-12-18 (AI-authored)
+## Reading
+Hernán & Robins, Causal Inference: What If, Chapter 7, §7.3 Confounding and the backdoor criterion: https://miguelhernan.org/s/hernanrobins_WhatIf_2jan25.pdf#page=98 (verified 2026-12-18). Skip other chapters. Review [yesterday's guide](../2026-12-17/study-guide.md) only as needed.
+## Theory
+A fork A <- H -> Y induces association even without a direct effect. A collider A -> C <- Y can induce association when conditioned on. Selecting adjustment variables by predictive accuracy alone is therefore unsafe. A valid pre-treatment backdoor set blocks noncausal paths; identification also requires consistency and support/positivity. An invariant structural coefficient does not guarantee invariant inverse prediction.
+## Independent checkpoint
+Use independent standard Gaussian U,V,W. H=U, A=H+V, Y=2A+3H+W. Target changes H to 2+2U, with other assignments unchanged. Derive naive and adjusted slopes in both environments before reading yesterday's solution. Then construct a separate collider example with independent A,Y and C=A+Y+noise; predict marginal and conditional association. Finally explain why aggregate-to-device NILM prediction is anticausal and why a stable forward mechanism does not imply stable posterior.
+## CPU exercise
+Use NumPy seed 42, n=10000 per environment. Fit OLS with intercept for Y~A and Y~A+H. For collider example use independent standard normals and residualize A,Y on C; compare marginal and partial correlation. Record analytical predictions before execution, estimated values and absolute errors. Source/target fits are diagnostic comparisons, not a deployed DG method; no target tuning. Synthetic data only.
+## Completion
+Complete existing Day 00/01 deliverables first. Record independent answers in journal/2026-12-18.md and code/results in experiments/foundations_review_20261218.py and experiments/results/foundations_review_20261218.md if absent; otherwise use a distinct suffix. Label AI assistance. No mastery claim until reviewed.
