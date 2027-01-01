@@ -13,7 +13,7 @@ Unverified is not zero. Current evidence does not support a numeric score:
 - Temporal causality / OOD: Unverified.
 
 ## Workload decision
-Todoist has 11 active tasks in the target project, all overdue as of 2027-01-01; the account-wide today-plus-overdue query returned those same 11 items and no other overdue task in its result. Preserve all old tasks unchanged. Add only one 60-minute checkpoint today; do not expand the backlog.
+Todoist has 12 active tasks in the target project, all overdue as of 2027-01-01; the account-wide today-plus-overdue query returned those same 12 items and no other overdue task in its result. Preserve all old tasks unchanged. Add only one 60-minute checkpoint today; do not expand the backlog.
 
 ## Learning Objective
 Critically audit the identifiability and causal-claim boundary in COGS for transfer to cross-house NILM. Separate (i) latent-variable identifiability under the paper's temporal SCM assumptions, (ii) causal-parent selection for the target, (iii) unsupervised domain inference, and (iv) empirical OOD performance. State which assumptions are observable or falsifiable with aggregate-only NILM data and which remain untestable without extra measurements/interventions.
